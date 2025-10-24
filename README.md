@@ -1,6 +1,6 @@
 # 1inch API & SDK Tutorial
 
-A comprehensive tutorial repository demonstrating how to interact with the 1inch API and use the 1inch SDK for token swaps and DeFi operations. This repository accompanies a YouTube video tutorial.
+A comprehensive tutorial repository demonstrating how to interact with the 1inch API and use the 1inch SDK for token swaps and DeFi operations. This repository accompanies a [YouTube video tutorial](https://www.youtube.com/watch?v=vxiIgS1vRjM).
 
 ## 🚀 Features
 
